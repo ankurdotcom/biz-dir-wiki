@@ -1,0 +1,68 @@
+# Test Results (Must be outside version control per requirements)
+tests/results/
+test-results/
+test_results/
+**/test-results/**
+**/test_results/**
+*.test-output
+*.test-log
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# Environment and Configuration
+.env
+.env.local
+.env.production
+*.config.local
+
+# Docker data and logs
+data/
+logs/
+*.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Security sensitive files (use external documentation)
+credentials/
+secrets/
+private-keys/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# AI Knowledge - Local session data (keep structure, exclude personal data)
+knowledge/local-session-*.md
+knowledge/temp-*.md
